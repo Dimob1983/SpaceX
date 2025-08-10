@@ -1,0 +1,17 @@
+.mag-main {
+    background-color: #d3d3d3;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;     
+    padding: 20px;
+}
+
+.mag-title{
+    display: flex;
+    padding-left: 80px;
+    padding-top: 40px;
+    background-color: #d3d3d3;
+    font-size: 32px;
+    height: 100px; 
+}
