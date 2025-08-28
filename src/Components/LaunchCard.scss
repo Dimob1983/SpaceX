@@ -1,0 +1,54 @@
+.card {
+    border: 2px solid #3b82f6; // синий цвет, как в Mantine blue[6]
+    border-radius: 20px;
+    padding: 16px;
+    display: grid;
+    justify-items: center;
+    gap: 12px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+  
+    &__image img {
+      width: 160px;
+      height: 160px;
+      object-fit: contain;
+    }
+  
+    &__content {
+      text-align: center;
+    }
+  
+    &__title {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0;
+    }
+  
+    &__subtitle {
+      font-size: 14px;
+      color: #666;
+      margin: 4px 0 0;
+    }
+  
+    &__button {
+      padding: 8px 16px;
+      background: #6366f1;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s ease;
+  
+      &:hover {
+        background: #4f46e5;
+      }
+    }
+  }
+  
